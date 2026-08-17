@@ -1,0 +1,5 @@
+{
+    "url": "https://github.com/envoyproxy/toolshed/releases/download/bazel-v0.4.6/toolshed-bazel-v0.4.6.tar.gz",
+    "integrity": "sha256-TJSbVNqBboNnMCj68ogxIG8O86KPxOuVzAGlJ12Fz+Y=",
+    "strip_prefix": "toolshed-bazel-v0.4.6"
+}
